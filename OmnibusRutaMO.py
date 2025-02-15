@@ -4,6 +4,8 @@ import matplotlib.pyplot as plt
 import random
 from itertools import permutations
 
+import utils.transport
+import utils.session
 # **1️⃣ Generar Datos del Problema VRPTW (Ahora con más vehículos y clientes)**
 num_clientes = 8  # Más clientes para mayor complejidad
 num_vehiculos = 3  # Múltiples vehículos
